@@ -1,0 +1,3 @@
+addim,evvel_setir,sonra_setir,tesir_eden_setir,sebeb
+remove_duplicate_customers,2251,2232,19,unikalliq: dublikat customer_id setirleri silindi
+normalize_customer_city,2232,2232,1376,ardicillliq: seher adlarinda boyuk-kicik herf ve bosluqlar standartlasdirildi
