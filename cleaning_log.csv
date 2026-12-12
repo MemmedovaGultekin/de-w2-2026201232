@@ -1,3 +1,8 @@
 addim,evvel_setir,sonra_setir,tesir_eden_setir,sebeb
 remove_duplicate_customers,2251,2232,19,unikalliq: dublikat customer_id setirleri silindi
 normalize_customer_city,2232,2232,1376,ardicillliq: seher adlarinda boyuk-kicik herf ve bosluqlar standartlasdirildi
+deduplicate_orders,61604,61232,372,unikalliq: dublikat order_id setirleri silindi
+normalize_order_status,61232,61232,15380,ardicillliq: status deyerleri kicik herfe cevrildi
+clean_order_amount_na_and_negative,61232,61232,502,tamliq_ve_duzgunluk: N/A (193) ve menfi (309) meblegler median ile evezlendi
+flag_order_amount_outliers,61232,61232,62,deqiqlik: 99.9-cu persentilden (18069.23) yuksek meblegler yoxlanildi
+filter_order_dates_2026,61232,61122,110,vaxtinda_olma: 2026 ilinden kenar tarixli setirler ayird edildi
